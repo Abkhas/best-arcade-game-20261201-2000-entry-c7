@@ -1,0 +1,21 @@
+{
+  "seed": 20261202,
+  "shots": {
+    "01-cover.jpg": {
+      "bytes": 109059,
+      "sha256": "b367470dc961f1ddd826ef3e546a316566781e8e19f4598dd1521b9fc2e2ed80"
+    },
+    "02-pick.jpg": {
+      "bytes": 82587,
+      "sha256": "426c6267b9d081a2ccff7fe231de3c4052c073701b8aa42b194fbf2eaf62efaa"
+    },
+    "03-gameover.jpg": {
+      "bytes": 86858,
+      "sha256": "0150aec97f0b9937c69457d23f69a145d45b9d6bd45309b6432faace353eda07"
+    },
+    "04-fuel.jpg": {
+      "bytes": 112854,
+      "sha256": "4590fc370c5a9cb1a03682213e64d4870a7ade6deff1f8c95f865279898c0ae3"
+    }
+  }
+}

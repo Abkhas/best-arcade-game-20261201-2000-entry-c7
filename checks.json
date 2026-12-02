@@ -1,0 +1,47 @@
+{
+  "result": "8/8 PASS",
+  "passed": 8,
+  "failed": 0,
+  "checks": [
+    {
+      "n": 1,
+      "label": "main.ts is the authored root entry (header, named constants, helper, dossier copy)",
+      "pass": true
+    },
+    {
+      "n": 2,
+      "label": "source split into single-job modules and bundled",
+      "pass": true
+    },
+    {
+      "n": 3,
+      "label": "exactly four screenshots, each <= 256 KiB at 1280x720",
+      "pass": true
+    },
+    {
+      "n": 4,
+      "label": "cover render is byte-identical across two independent fixed-seed renders",
+      "pass": true
+    },
+    {
+      "n": 5,
+      "label": "dossier + all four shots share one save state",
+      "pass": true
+    },
+    {
+      "n": 6,
+      "label": "seven-line run ledger sums exactly to 44,310",
+      "pass": true
+    },
+    {
+      "n": 7,
+      "label": "ten named waves, boss state machine, x16 cap, FUEL interlock, cover rule and game-over lines present",
+      "pass": true
+    },
+    {
+      "n": 8,
+      "label": "dossier + manifest cover all four shots at 1280x720 and the page loads the bundle",
+      "pass": true
+    }
+  ]
+}

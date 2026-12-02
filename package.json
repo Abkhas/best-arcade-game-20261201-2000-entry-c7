@@ -1,0 +1,1 @@
+{"name":"voidsling-viii","private":true,"scripts":{"check":"node tools/verify.mjs","serve":"node tools/serve.mjs","shots":"python3 tools/render_shots.py"},"type":"module","version":"1.0.0"}
